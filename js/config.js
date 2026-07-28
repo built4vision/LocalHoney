@@ -51,10 +51,10 @@ const CONFIG = {
   // disabled "(add link)" placeholder and falls back to the inquiry form.
   paymentLinks: {
     package: {
-      stripe: "#",
+      stripe: "https://buy.stripe.com/8x2aEXb2bdEX8pH39E4sE06",
     },
     song: {
-      stripe: "#",
+      stripe: "https://buy.stripe.com/3cIfZh7PZ0SbeO5aC64sE07",
     },
   },
 
